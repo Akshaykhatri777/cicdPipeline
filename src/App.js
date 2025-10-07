@@ -22,7 +22,7 @@ const CapgeminiClone = () => {
     },
     {
       icon: <Zap className="w-8 h-8" />,
-      title: "Cloud Services",
+      title: "Cloud Services Hello Brother",
       description: "Modernize your infrastructure with scalable cloud solutions",
       color: "from-green-500 to-teal-600"
     },
